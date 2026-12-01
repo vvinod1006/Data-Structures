@@ -66,6 +66,7 @@
 | [0049-group-anagrams](https://github.com/vvinod1006/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/vvinod1006/Data-Structures/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/vvinod1006/Data-Structures/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0137-single-number-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0137-single-number-ii/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vvinod1006/Data-Structures/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -189,6 +190,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0343-integer-break](https://github.com/vvinod1006/Data-Structures/tree/main/0343-integer-break/) | Medium |
 | [1025-divisor-game](https://github.com/vvinod1006/Data-Structures/tree/main/1025-divisor-game/) | Easy |
 ## Counting
@@ -231,6 +233,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vvinod1006/Data-Structures/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1221-split-a-string-in-balanced-strings](https://github.com/vvinod1006/Data-Structures/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 ## Enumeration
