@@ -32,6 +32,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/vvinod1006/Data-Structures/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/vvinod1006/Data-Structures/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2540-minimum-common-value](https://github.com/vvinod1006/Data-Structures/tree/main/2540-minimum-common-value/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/vvinod1006/Data-Structures/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,6 +58,7 @@
 | [2129-capitalize-the-title](https://github.com/vvinod1006/Data-Structures/tree/main/2129-capitalize-the-title/) | Easy |
 | [2716-minimize-string-length](https://github.com/vvinod1006/Data-Structures/tree/main/2716-minimize-string-length/) | Easy |
 | [2744-find-maximum-number-of-string-pairs](https://github.com/vvinod1006/Data-Structures/tree/main/2744-find-maximum-number-of-string-pairs/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/vvinod1006/Data-Structures/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3931-check-adjacent-digit-differences](https://github.com/vvinod1006/Data-Structures/tree/main/3931-check-adjacent-digit-differences/) | Easy |
 ## Array
 | Problem Name | Difficulty |
