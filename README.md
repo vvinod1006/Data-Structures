@@ -24,6 +24,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/vvinod1006/Data-Structures/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/vvinod1006/Data-Structures/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/vvinod1006/Data-Structures/tree/main/0018-4sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vvinod1006/Data-Structures/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
@@ -70,6 +71,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/vvinod1006/Data-Structures/tree/main/0001-two-sum/) | Easy |
 | [0004-median-of-two-sorted-arrays](https://github.com/vvinod1006/Data-Structures/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0011-container-with-most-water](https://github.com/vvinod1006/Data-Structures/tree/main/0011-container-with-most-water/) | Medium |
 | [0014-longest-common-prefix](https://github.com/vvinod1006/Data-Structures/tree/main/0014-longest-common-prefix/) | Easy |
 | [0015-3sum](https://github.com/vvinod1006/Data-Structures/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/vvinod1006/Data-Structures/tree/main/0018-4sum/) | Medium |
@@ -250,6 +252,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/vvinod1006/Data-Structures/tree/main/0011-container-with-most-water/) | Medium |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vvinod1006/Data-Structures/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
