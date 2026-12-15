@@ -30,6 +30,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/vvinod1006/Data-Structures/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0042-trapping-rain-water](https://github.com/vvinod1006/Data-Structures/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/vvinod1006/Data-Structures/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/vvinod1006/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0151-reverse-words-in-a-string](https://github.com/vvinod1006/Data-Structures/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vvinod1006/Data-Structures/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/vvinod1006/Data-Structures/tree/main/0189-rotate-array/) | Medium |
@@ -84,6 +85,7 @@
 | [0049-group-anagrams](https://github.com/vvinod1006/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/vvinod1006/Data-Structures/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
+| [0088-merge-sorted-array](https://github.com/vvinod1006/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/vvinod1006/Data-Structures/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0137-single-number-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0137-single-number-ii/) | Medium |
@@ -170,6 +172,7 @@
 | [0018-4sum](https://github.com/vvinod1006/Data-Structures/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/vvinod1006/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/vvinod1006/Data-Structures/tree/main/0075-sort-colors/) | Medium |
+| [0088-merge-sorted-array](https://github.com/vvinod1006/Data-Structures/tree/main/0088-merge-sorted-array/) | Easy |
 | [0215-kth-largest-element-in-an-array](https://github.com/vvinod1006/Data-Structures/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/vvinod1006/Data-Structures/tree/main/0217-contains-duplicate/) | Easy |
 | [0229-majority-element-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0229-majority-element-ii/) | Medium |
