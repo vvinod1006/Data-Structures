@@ -1,15 +1,18 @@
 class Solution {
     public boolean containsNearbyDuplicate(int[] nums, int k) {
-        HashMap<Integer,Integer> h= new HashMap<>();
+        HashSet<Integer> set = new HashSet<>();
 
-        for (int i=0;i< nums.length; i++) {
-            int val = nums[i];
-            if (h.containsKey(val) && i-h.get(val) <= k) {
+        for(int i = 0; i < nums.length; i++){
+            if(set.contains(nums[i])){
                 return true;
             }
-            h.put(val, i);
-        }
+            set.add(nums[i]);
 
-        return false;        
+            if(set.size() > k){
+                set.remove(nums[i-k]);
+            }
+            
+        }  
+        return false; 
     }
 }
