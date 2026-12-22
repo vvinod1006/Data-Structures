@@ -44,6 +44,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/vvinod1006/Data-Structures/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0014-longest-common-prefix](https://github.com/vvinod1006/Data-Structures/tree/main/0014-longest-common-prefix/) | Easy |
 | [0049-group-anagrams](https://github.com/vvinod1006/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/vvinod1006/Data-Structures/tree/main/0151-reverse-words-in-a-string/) | Medium |
@@ -124,6 +125,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/vvinod1006/Data-Structures/tree/main/0001-two-sum/) | Easy |
+| [0003-longest-substring-without-repeating-characters](https://github.com/vvinod1006/Data-Structures/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0041-first-missing-positive](https://github.com/vvinod1006/Data-Structures/tree/main/0041-first-missing-positive/) | Hard |
 | [0049-group-anagrams](https://github.com/vvinod1006/Data-Structures/tree/main/0049-group-anagrams/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/vvinod1006/Data-Structures/tree/main/0128-longest-consecutive-sequence/) | Medium |
@@ -202,6 +204,7 @@
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/vvinod1006/Data-Structures/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0219-contains-duplicate-ii](https://github.com/vvinod1006/Data-Structures/tree/main/0219-contains-duplicate-ii/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
