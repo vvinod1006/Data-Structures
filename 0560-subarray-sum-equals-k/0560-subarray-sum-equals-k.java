@@ -1,15 +1,15 @@
 class Solution {
     public int subarraySum(int[] nums, int k) {
-        int count = 0;
-        for (int i = 0; i <= nums.length-1; i++) {
-            int currentSum = 0;
-            for (int j = i; j <=nums.length-1; j++) {
-                currentSum += nums[j];
-                if (currentSum == k) {
-                    count++;
+       int count = 0; 
+       for(int i = 0; i < nums.length; i++){
+        int currSum = 0;
+            for(int j = i; j < nums.length; j++){
+                currSum += nums[j];
+                if(currSum == k){
+                    count ++;
                 }
             }
-        }
-        return count;
+       }
+       return count;
     }
 }
