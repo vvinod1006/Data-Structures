@@ -1,29 +1,30 @@
 class Solution {
     public int longestConsecutive(int[] nums) {
-        HashMap<Integer, Boolean> map = new HashMap<>();
-        for (int num : nums) {
-            map.put(num, Boolean.FALSE);
-        }
-
-        int longestLength = 0;
-        for (int num : nums) {
-
+       HashMap<Integer , Boolean> map = new HashMap<>();
+       for(int x : nums){
+        map.put(x , Boolean.FALSE);
+       }
+       
+       int longestLength = 0;
+       for(int num : nums){
             int currLength = 1;
+
             int nextNum = num + 1;
-            while (map.containsKey(nextNum) && map.get(nextNum) == false) {
-                currLength++;
-                map.put(nextNum, Boolean.TRUE);
-                nextNum++;
+            while(map.containsKey(nextNum) && map.get(nextNum) == false){
+                currLength ++;
+                map.put(nextNum , Boolean.TRUE);
+                nextNum ++;
             }
 
             int prevNum = num - 1;
-            while (map.containsKey(prevNum) && map.get(prevNum) == false) {
-                currLength++;
-                map.put(prevNum, Boolean.TRUE);
-                prevNum--;
+            while(map.containsKey(prevNum) && map.get(prevNum) == false){
+                currLength ++;
+                map.put(prevNum , Boolean.TRUE);
+                prevNum --;
             }
-            longestLength = Math.max(longestLength, currLength);
-        }
-        return longestLength;
+            longestLength = Math.max(currLength , longestLength);
+       }
+
+       return longestLength;
     }
 }
